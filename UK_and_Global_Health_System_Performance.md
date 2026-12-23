@@ -1,11 +1,11 @@
-# **# UK and Global Health System Performance (2018 to 2024)** 
+# ** UK and Global Health System Performance (2018 to 2024)** 
 ## Author:          Aftab Ahmad
 ## Project:         DataDNA November 2026 Data Analysis Challenge
 ## Date:            23 Dcember, 2026
 ## Tools:           Power BI | Power Query | DAX | Data Modelling
 ## Contact:         aftabajk@gmail.com
 
-## **`` <span style="color:blue;">1. Project Overview</span>``**:
+## **``Project Overview``**:
 When healthcare systems face a global crisis, recovery is rarely uniform. Hospital capacity may stabilise while emergency departments remain under pressure, elective waiting times continue to rise, and workforce wellbeing deteriorates.
 
 Understanding these interconnected challenges requires more than monitoring individual performance indicators. It requires a comprehensive assessment of how different components of healthcare systems respond, recover, and evolve.
@@ -45,6 +45,8 @@ These principles ensured that the analysis moved beyond descriptive visualisatio
 ## **``4. Key Findings and Strategic Insights``**:
 #### ** 4.1 Pandemic Shock: Capacity Recovered, but Emergency Services Lagged **
 
+![Pandemic Shock in Acute Care](images/2_Pandemic_Shock.jpg)
+
 ICU occupancy increased from 72.3% before the pandemic to 81.8% during the acute phase, representing a 9.5 percentage-point increase.
 Occupancy peaked at 84.4% in Q1 2021 before returning to within one percentage point of its pre-pandemic baseline by Q1 2023.
 Emergency department performance, however, followed a different trajectory. After reaching 83.5% in Q2 2020, four-hour performance declined over nine consecutive quarters, reaching 64.6% in Q3 2022, approximately 16.5 percentage points below its pre-pandemic average.
@@ -52,7 +54,9 @@ Excess mortality also outlasted the ICU surge. It peaked at 31.7 per 100,000 peo
 
 **Strategic implication:** The stabilisation of critical-care capacity alone is insufficient to demonstrate system-wide recovery. Emergency services, patient flow, operational capacity, and health outcomes require independent monitoring.
 
-#### ** 4.2 Elective Care: Recovery Was Uneven Across Countries **:
+#### **4.2 Elective Care: Recovery Was Uneven Across Countries**:
+
+![Elective Backlog](images/3_Elective_Backlog.jpg)
 Average elective waiting times increased from **9.0 weeks in 2019 to 17.0 weeks in 2021**, approximately 1.88 times their original level.
 By the second half of 2022, the pooled waiting-time level across Sweden, Norway, Denmark, Finland, and Germany had returned to approximately 107% of its 2019 baseline.
 
@@ -64,7 +68,10 @@ These findings demonstrate that exposure to a common global disruption does not 
 
 **Strategic implication:** Historical baselines and international benchmarking can help identify persistent service gaps and inform further investigation into recovery practices.
 
-#### ** 4.3 Healthcare Spending: A Persistent UK-EU Gap **:
+#### **4.3 Healthcare Spending: A Persistent UK-EU Gap**:
+
+![Health Spending](images/4_Health_Spending.jpg)
+
 Average healthcare expenditure per person revealed a consistent difference between the UK and EU member countries.
 
 | Indicator |Spending per person|
@@ -75,12 +82,13 @@ Average healthcare expenditure per person revealed a consistent difference betwe
 | UK spending relative to EU | 86% |
 
 The UK remained at approximately 86% of EU-member spending across every year and pandemic phase, indicating that the difference was persistent rather than limited to the pandemic period.
-
 However, expenditure alone does not establish healthcare efficiency or explain differences in service outcomes.
 
 **Strategic implication:** Financial benchmarking should be evaluated alongside workforce availability, service accessibility, waiting times, and health outcomes before drawing conclusions about resource adequacy or efficiency.
 
-#### ** 4.4 Workforce Under Strain: Capacity and Wellbeing Are Interconnected **:
+#### **4.4 Workforce Under Strain: Capacity and Wellbeing Are Interconnected**:
+
+![Work Force Strain](images/5_Work_Force Strain.jpg)
 Workforce pressure intensified during the pandemic, with both the overall burnout index and vacancy rate reaching their highest levels in 2022.
 
 | Peak indicator in 2022 | Overall | UK |
@@ -96,7 +104,9 @@ The analysis identified a positive correlation of r = 0.58 between vacancy rates
 
 **Strategic implication:** Workforce planning should integrate recruitment, retention, staffing capacity, and employee wellbeing rather than treating them as independent operational challenges.
 
-#### ** 4.5 Long-Term Disease Trends: Pressure Beyond the Pandemic **:
+#### **4.5 Long-Term Disease Trends: Pressure Beyond the Pandemic**:
+
+![Long Disease](images/6_Long_Disease.jpg)
 While pandemic-related indicators showed varying degrees of recovery, longer-term disease trends highlighted additional challenges for future healthcare planning.
 
 Across the countries represented in the dataset:
