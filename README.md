@@ -1,17 +1,10 @@
 # **UK and Global Health System Performance (2018 to 2024)** 
 
-#### Author:          Aftab Ahmad
-#### Project:         DataDNA November 2026 Data Analysis Challenge
-#### Date:            23 Decmber, 2026
-#### Tools:           Power BI | Power Query | DAX | Data Modelling
-#### Contact:         aftabajk@gmail.com
-
-|---|:---|
-####  | Author:       |     Aftab Ahmad |
-####  | Project:      |     DataDNA November 2026 Data Analysis Challenge |
-####  | Date:         |     23 Decmber, 2026 |
-####  | Tools:        |     Power BI | Power Query | DAX | Data Modelling |
-####  |Contact:       |     aftabajk@gmail.com |
+### **Author:**          Aftab Ahmad
+### **Project:**         DataDNA November 2026 Data Analysis Challenge
+### **Date:**            23 December, 2026
+### **Tools:**           Power BI | Power Query | DAX | Data Modelling
+### **Contact:**         aftabajk@gmail.com
 
 ------
 
