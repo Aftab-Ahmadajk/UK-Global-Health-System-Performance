@@ -1,15 +1,14 @@
-# ** UK and Global Health System Performance (2018 to 2024)** 
-## Author:          Aftab Ahmad
-## Project:         DataDNA November 2026 Data Analysis Challenge
-## Date:            23 Dcember, 2026
-## Tools:           Power BI | Power Query | DAX | Data Modelling
-## Contact:         aftabajk@gmail.com
+# **UK and Global Health System Performance (2018 to 2024)** 
+### Author:          Aftab Ahmad
+### Project:         DataDNA November 2026 Data Analysis Challenge
+### Date:            23 Dcember, 2026
+### Tools:           Power BI | Power Query | DAX | Data Modelling
+### Contact:         aftabajk@gmail.com
 
 ## **``Project Overview``**:
 When healthcare systems face a global crisis, recovery is rarely uniform. Hospital capacity may stabilise while emergency departments remain under pressure, elective waiting times continue to rise, and workforce wellbeing deteriorates.
 
 Understanding these interconnected challenges requires more than monitoring individual performance indicators. It requires a comprehensive assessment of how different components of healthcare systems respond, recover, and evolve.
-
 As part of the DataDNA November 2026 Data Analysis Challenge, I developed an interactive Power BI analytical report covering **32 countries and 212 fictional health-system regions between 2018 and 2024.**
 
 The project was guided by a central question:
@@ -28,7 +27,7 @@ The analysis focused on five key business questions:
 -   What relationship existed between workforce vacancies and staff burnout?
 -   What do long-term disease trends indicate across regions and income groups?
 
-### **3. Data Architecture and Analytical Methodology**:
+## **``3. Data Architecture and Analytical Methodology``**:
 I developed a relational star-schema model comprising three dimension tables and two fact tables, integrating quarterly health-performance observations with annual workforce survey data.
 The model enabled consistent analysis across countries, WHO regions, income groups, and pandemic phases while preserving the original analytical grain of each dataset.
 
@@ -43,7 +42,8 @@ To maintain analytical integrity, I applied several methodological principles:
 These principles ensured that the analysis moved beyond descriptive visualisation towards structured, measurable, and contextually meaningful insights.
 
 ## **``4. Key Findings and Strategic Insights``**:
-#### ** 4.1 Pandemic Shock: Capacity Recovered, but Emergency Services Lagged **
+
+### **4.1 Pandemic Shock: Capacity Recovered, but Emergency Services Lagged**
 
 ![Pandemic Shock in Acute Care](images/2_Pandemic_Shock.jpg)
 
@@ -54,7 +54,7 @@ Excess mortality also outlasted the ICU surge. It peaked at 31.7 per 100,000 peo
 
 **Strategic implication:** The stabilisation of critical-care capacity alone is insufficient to demonstrate system-wide recovery. Emergency services, patient flow, operational capacity, and health outcomes require independent monitoring.
 
-#### **4.2 Elective Care: Recovery Was Uneven Across Countries**:
+### **4.2 Elective Care: Recovery Was Uneven Across Countries**:
 
 ![Elective Backlog](images/3_Elective_Backlog.jpg)
 Average elective waiting times increased from **9.0 weeks in 2019 to 17.0 weeks in 2021**, approximately 1.88 times their original level.
@@ -68,7 +68,7 @@ These findings demonstrate that exposure to a common global disruption does not 
 
 **Strategic implication:** Historical baselines and international benchmarking can help identify persistent service gaps and inform further investigation into recovery practices.
 
-#### **4.3 Healthcare Spending: A Persistent UK-EU Gap**:
+### **4.3 Healthcare Spending: A Persistent UK-EU Gap**:
 
 ![Health Spending](images/4_Health_Spending.jpg)
 
@@ -86,7 +86,7 @@ However, expenditure alone does not establish healthcare efficiency or explain d
 
 **Strategic implication:** Financial benchmarking should be evaluated alongside workforce availability, service accessibility, waiting times, and health outcomes before drawing conclusions about resource adequacy or efficiency.
 
-#### **4.4 Workforce Under Strain: Capacity and Wellbeing Are Interconnected**:
+### **4.4 Workforce Under Strain: Capacity and Wellbeing Are Interconnected**:
 
 ![Work Force Strain](images/5_Work_Force Strain.jpg)
 Workforce pressure intensified during the pandemic, with both the overall burnout index and vacancy rate reaching their highest levels in 2022.
@@ -104,7 +104,7 @@ The analysis identified a positive correlation of r = 0.58 between vacancy rates
 
 **Strategic implication:** Workforce planning should integrate recruitment, retention, staffing capacity, and employee wellbeing rather than treating them as independent operational challenges.
 
-#### **4.5 Long-Term Disease Trends: Pressure Beyond the Pandemic**:
+### **4.5 Long-Term Disease Trends: Pressure Beyond the Pandemic**:
 
 ![Long Disease](images/6_Long_Disease.jpg)
 While pandemic-related indicators showed varying degrees of recovery, longer-term disease trends highlighted additional challenges for future healthcare planning.
@@ -141,8 +141,8 @@ The report moves beyond descriptive reporting by connecting analytical findings 
 ## **``6. Strategic Recommendations``**:
 Based on the evidence within the simulated scenario, the following priorities emerge for board-level consideration:
 
-| Strategic priority |Recommended action|
-|---|---:|
+| **Strategic priority** |**Recommended action**|
+|---|:---|
 | Emergency care resilience| Strengthen patient flow, discharge processes, staffing, and operational capacity. |
 | Elective-care recovery| Establish measurable recovery targets and investigate international benchmarking practices. |
 | Workforce sustainability| Integrate vacancy monitoring, recruitment, retention, and staff wellbeing. |
@@ -170,11 +170,13 @@ The central finding of this project is that health system recovery is not a sing
 
 Critical-care capacity can stabilise while emergency services remain under pressure. Elective-care recovery can differ substantially across countries. Workforce challenges can persist beyond the acute phase, while chronic disease trends create additional demands on future healthcare resources.
 
-By integrating relational data modelling, DAX, statistical trend analysis, international benchmarking, and interactive Power BI visualisations, I developed an analytical report that connects operational performance with broader strategic priorities.
-
-Beyond its technical implementation, this project reinforced a fundamental principle of data analytics:
+By integrating relational data modelling, DAX, statistical trend analysis, international benchmarking, and interactive Power BI visualisations, I developed an analytical report that connects operational performance with broader strategic priorities. Beyond its technical implementation, this project reinforced a fundamental principle of data analytics:
 
 **The true value of data storytelling lies not in presenting numbers, but in transforming evidence into meaningful insights, communicating uncertainty responsibly, and enabling better-informed decisions.**
 
+Thank you for taking the time to read my analysis report on Bharat Herald a legacy newspaer.
 
-*Project attribution: DataDNA November 2026 Data Analysis Challenge. All healthcare performance, workforce, spending, and fictional regional values are synthetic and intended for analytical learning and portfolio demonstration.*
+I would greatly appreciate your feedback and suggestions regarding this analysis report. Your input is invaluable in helping me refine and improve my work. Please feel free to share your thoughts by emailing me at **aftabajk@gmail.com** or connecting with me on [LinkedIn](https://www.linkedin.com/in/aftab-ahmad-data-analyst/)
+
+
+_**Project attribution:** DataDNA November 2026 Data Analysis Challenge. All healthcare performance, workforce, spending, and fictional regional values are synthetic and intended for analytical learning and portfolio demonstration._
