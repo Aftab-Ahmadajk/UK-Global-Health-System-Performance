@@ -1,10 +1,20 @@
 # **UK and Global Health System Performance (2018 to 2024)** 
-### Author:          Aftab Ahmad
-### Project:         DataDNA November 2026 Data Analysis Challenge
-### Date:            23 Decmber, 2026
-### Tools:           Power BI | Power Query | DAX | Data Modelling
-### Contact:         aftabajk@gmail.com
+
+#### Author:          Aftab Ahmad
+#### Project:         DataDNA November 2026 Data Analysis Challenge
+#### Date:            23 Decmber, 2026
+#### Tools:           Power BI | Power Query | DAX | Data Modelling
+#### Contact:         aftabajk@gmail.com
+
+|---|:---|
+####  | Author:       |     Aftab Ahmad |
+####  | Project:      |     DataDNA November 2026 Data Analysis Challenge |
+####  | Date:         |     23 Decmber, 2026 |
+####  | Tools:        |     Power BI | Power Query | DAX | Data Modelling |
+####  |Contact:       |     aftabajk@gmail.com |
+
 ------
+
 ## **``Project Overview``**:
 When healthcare systems face a global crisis, recovery is rarely uniform. Hospital capacity may stabilise while emergency departments remain under pressure, elective waiting times continue to rise, and workforce wellbeing deteriorates.
 
@@ -14,7 +24,9 @@ As part of the DataDNA November 2026 Data Analysis Challenge, I developed an int
 The project was guided by a central question:
 
 **How did health systems absorb the pandemic shock, which systems recovered, and what do longer-term workforce and disease trends reveal about future resilience?**
+
 ------
+
 ## **``2. Business Context and Strategic Objectives``**:
 Assuming the role of a Health System Performance Analyst within an International Policy Unit, my responsibility was to provide the board with an evidence-based assessment to support strategic discussions around healthcare funding, operational resilience, workforce sustainability, and public health priorities.
 
@@ -26,7 +38,9 @@ The analysis focused on five key business questions:
 -   How did UK healthcare spending compare with EU member countries?
 -   What relationship existed between workforce vacancies and staff burnout?
 -   What do long-term disease trends indicate across regions and income groups?
+-   
 ------
+
 ## **``3. Data Architecture and Analytical Methodology``**:
 I developed a relational star-schema model comprising three dimension tables and two fact tables, integrating quarterly health-performance observations with annual workforce survey data.
 The model enabled consistent analysis across countries, WHO regions, income groups, and pandemic phases while preserving the original analytical grain of each dataset.
@@ -40,7 +54,9 @@ To maintain analytical integrity, I applied several methodological principles:
 -   **Data modelling:** Maintained separate observation frequencies to avoid misleading comparisons between quarterly performance and annual workforce indicators.
 
 These principles ensured that the analysis moved beyond descriptive visualisation towards structured, measurable, and contextually meaningful insights.
+
 ------
+
 ## **``4. Key Findings and Strategic Insights``**:
 
 ### **4.1 Pandemic Shock: Capacity Recovered, but Emergency Services Lagged**
@@ -117,7 +133,9 @@ South-East Asia recorded the steepest trends for both indicators. However, this 
 Recorded cancer incidence revealed contrasting patterns across income groups. High-income countries experienced an annual increase of 3.88 cases per 100,000 people, while low-income countries recorded a decline of 1.41 cases. Lower recorded incidence, however, does not necessarily indicate a lower disease burden. Differences in screening, diagnostic capacity, and disease registration must also be considered.
 
 **Strategic implication:** Long-term healthcare planning should balance immediate operational recovery with preventive healthcare, disease surveillance, and diagnostic infrastructure.
+
 ------
+
 ## **``5. From Data to Decision-Making``**:
 
 The final Power BI report transforms multidimensional healthcare data into an integrated decision-support solution for the International Policy Unit board.
@@ -133,7 +151,9 @@ Through interactive visualisations, historical baselines, international benchmar
 -   Support evidence-informed discussions around resource allocation, workforce planning, and public health priorities.
 
 The report moves beyond descriptive reporting by connecting analytical findings with their strategic implications, while acknowledging the limitations of the underlying synthetic data.
+
 ------
+
 ## **``6. Strategic Recommendations``**:
 Based on the evidence within the simulated scenario, the following priorities emerge for board-level consideration:
 
@@ -147,7 +167,9 @@ Based on the evidence within the simulated scenario, the following priorities em
 | System-wide resilience | Adopt a balanced performance framework covering operational, financial, workforce, and population health indicators. |
 
 These recommendations represent strategic implications for the simulated scenario and require real-world validation before informing actual policy decisions.
+
 ------
+
 ## **``7. Analytical Limitations and Ethical Responsibility``**:
 Responsible data storytelling requires communicating not only what the evidence reveals but also what it cannot establish.
 
@@ -160,7 +182,9 @@ This analysis acknowledges several important limitations:
 - **Responsible benchmarking:** Comparisons are intended to identify performance patterns and opportunities for investigation, not to negatively label individual healthcare systems.
 
 These considerations are essential to maintaining analytical credibility and preventing misleading interpretations.
+
 ------
+
 ## **``8. Conclusion``**:
 The central finding of this project is that health system recovery is not a single event, a single metric, or a uniform process.
 
