@@ -31,7 +31,6 @@ The analysis focused on five key business questions:
 -   How did UK healthcare spending compare with EU member countries?
 -   What relationship existed between workforce vacancies and staff burnout?
 -   What do long-term disease trends indicate across regions and income groups?
--   
 ------
 
 ## **``3. Data Architecture and Analytical Methodology``**:
