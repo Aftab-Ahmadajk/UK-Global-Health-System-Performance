@@ -96,7 +96,7 @@ However, expenditure alone does not establish healthcare efficiency or explain d
 
 ### **4.4 Workforce Under Strain: Capacity and Wellbeing Are Interconnected**:
 
-![5_Work_Force Strain.jpg](images/5_Work_Force Strain.jpg)
+![Workforce Strain.jpg](images/5_Work_force.jpg)
 
 Workforce pressure intensified during the pandemic, with both the overall burnout index and vacancy rate reaching their highest levels in 2022.
 
